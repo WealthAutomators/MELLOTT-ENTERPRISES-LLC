@@ -31,7 +31,7 @@ export default function AboutPage() {
               We focus on practical upgrades and essentials that earn their place.
             </p>
             <p className="mt-4">
-              Based in Springfield, Tennessee, we partner with reliable suppliers to offer fair prices
+              We partner with reliable suppliers to offer fair prices
               without compromising on quality. Every product is selected with care, and our team is
               dedicated to a smooth experience from browsing to delivery.
             </p>

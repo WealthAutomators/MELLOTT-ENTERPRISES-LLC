@@ -49,14 +49,6 @@ export default function RootLayout({
     email: company.email,
     url: "https://mellottenterprises.com",
     description: company.description,
-    address: {
-      "@type": "PostalAddress",
-      streetAddress: company.address.street,
-      addressLocality: company.address.city,
-      addressRegion: company.address.state,
-      postalCode: company.address.zip,
-      addressCountry: "US",
-    },
   };
 
   return (
