@@ -46,7 +46,7 @@ export const testimonials: Testimonial[] = [
     name: "Marcus H.",
     rating: 4,
     text: "Good everyday pick. The Portable Label Maker feels sturdy, and features like the laminated tape compatible are genuinely handy. Instructions could be clearer.",
-    location: "Springfield, TN",
+    location: "Austin, TX",
     product: "Portable Label Maker",
   },
   {
