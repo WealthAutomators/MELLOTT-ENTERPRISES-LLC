@@ -5,7 +5,6 @@ Modern utility marketplace storefront built on a shared ecommerce engine.
 **Brand:** Mellott Enterprises LLC  
 **Tagline:** Built for Everyday Living.  
 **Contact:** mellottenterprisesllc@gmail.com  
-**Address:** 5751 YOUNGVILLE RD, SPRINGFIELD, TN 37172
 
 ## Development
 
